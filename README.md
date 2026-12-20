@@ -14,7 +14,7 @@ This repository holds the paper design for our **Applications of ICT** end-semes
 
 
 
-#Team
+## Team
 
 
 
@@ -38,7 +38,7 @@ Each member prepared their own part. Files were shared in our group chat and com
 
 
 
-#What is in this repository
+## What is in this repository
 
 
 
@@ -66,7 +66,7 @@ If you only want to read one file, open the final report in the `report` folder.
 
 
 
-#The main task in the app
+## The main task in the app
 
 
 
@@ -74,7 +74,7 @@ A student posts an idea, a verified mentor shows interest, the student accepts, 
 
 
 
-#Course links
+## Course links
 
 
 
